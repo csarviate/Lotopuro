@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Loto Puro - Productos</title>
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preload" href="css/skeleton.css" as="style">
+    <link rel="stylesheet" href="css/skeleton.css">
+    <link rel="preload" href="css/custom.css" as="style">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-256x256.png">
+</head>
+
+<body>
+    <div class="whatsapp-float">
+        <a href="https://wa.link/nhrisi" target="_blank" id="whatsapp-contact">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <header id="header" class="header">
+        <div class="barra">
+        <div class="container">
+            <div class="row header-row">
+        <!--LOGO-->
+                <div class="logo-area">
+                    <a href="https://wa.link/nhrisi" target="_blank">
+                    <img src="img/logo1.png" class="mi-imagen" alt="Logo">
+                    </a>
+                </div>
+        <!--BUSCADO + CARRITO-->
+        
+           
+                     <style>
+                
+/* Ajustes solo para dispositivos móviles */
+@media (max-width: 768px) {
+    /* Contenedor del logo */
+    .logo-area {
+        position: static; /* Evita que se sobreponga */
+        display: flex;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    /* Tamaño del logo */
+    .mi-imagen {
+        width: 120px; 
+        height: auto;
+    }
+
+    /* Contenedor del buscador (asegúrate que tenga esta clase) */
+    .buscador {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Input del buscador */
+    .buscador input {
+        width: 90%;
+        max-width: 400px;
+    }
+
+}
+                </style>
+                
+                
+                
+        
+        
+        
+        
+        
+                <div class="center-area">
+                    <div class="search-cart-wrapper">
+                        <div class="search-container">
+                            <input type="text" id="buscador" class="u-full-width" placeholder="Buscar en Loto...">
+                            <i class="fas fa-search search-icon"></i>
+                        </div>
+                        <li class="submenu">
+                            <img src="img/cart.png" id="img-carrito" alt="carrito">
+                            <span id="cart-count">0</span>
+                            <div id="carrito">
+                                <table id="lista-carrito" class="u-full-width">
+                                    <thead>
+                                        <tr>
+                                            <th>Imagen</th>
+                                            <th>Nombre</th>
+                                            <th>Precio</th>
+                                            <th>Cantidad</th>
+                                            <th></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody></tbody>
+                                </table>
+                                
+                                <div class="cart-summary">
+                                    <div class="delivery-options">
+                                        <label class="delivery-label">
+                                            <input type="radio" name="delivery" value="pickup" checked>
+                                            <span>Recoger en tienda</span>
+                                        </label>
+                                        <label class="delivery-label">
+                                            <input type="radio" name="delivery" value="home">
+                                            <span>Envío a domicilio</span>
+                                        </label>
+                                        <div id="distance-container" style="display: none;">
+                                            <label for="distance">Distancia (km):</label>
+                                            <input type="number" id="distance" min="1" max="50" value="1">
+                                            <small>$<span id="delivery-cost">6000</span></small>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="cart-totals">
+                                        <div class="row">
+                                            <div class="six columns">
+                                                <p>Subtotal:</p>
+                                            </div>
+                                            <div class="six columns text-right">
+                                                <p>$<span id="subtotal">0</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="six columns">
+                                                <p>Envío:</p>
+                                            </div>
+                                            <div class="six columns text-right">
+                                                <p>$<span id="shipping">0</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="row total-row">
+                                            <div class="six columns">
+                                                <p><strong>Total:</strong></p>
+                                            </div>
+                                            <div class="six columns text-right">
+                                                <p><strong>$<span id="total">0</span></strong></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <a href="#" id="vaciar-carrito" class="button u-full-width">Vaciar Carrito</a>
+                                    <a href="#" id="pagar" class="button button-primary u-full-width">Proceder al Pago</a>
+                                    <a href="#" id="whatsapp-order" class="button whatsapp-button u-full-width">
+                                        <i class="fab fa-whatsapp"></i> Enviar pedido por WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </li>
+                    </div>
+                    <!-- ESTADO TIENDA -->
+                    <div class="store-area">
+                        <div class="store-info">
+                            <div class="status-open">
+                                <i class="fas fa-store"></i>
+                                <span>Abierto ahora</span>
+                            </div>
+                            <div class="schedule">
+                                <span>Horario: 9am - 8pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="categories-bar">
+        <div class="container">
+            <div class="row">
+                <div class="twelve columns">
+                    <div class="categories">
+                        <button class="category-btn active" data-category="all">Todos</button>
+                        <button class="category-btn" data-category="Deportivo">Deportivo</button>
+                        <button class="category-btn" data-category="Suplementos">Suplementos</button>
+                        <button class="category-btn" data-category="Vitaminas">Vitaminas</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </header>
+
+<div id="hero">
+    <div class="slider">
+        <div class="slides">
+            <div class="slide active">
+                <img src="img/banner4.jpg" alt="Banner 1">
+            </div>
+            <div class="slide">
+                <img src="img/banner2.jpg" alt="Banner 2">
+            </div>
+            <div class="slide">
+                <img src="img/banner3.jpg" alt="Banner 3">
+            </div>
+        </div>
+    
+<div class="dots"></div>
+
+        <!-- Botones -->
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </div>
+</div>
+    <div id="lista-cursos" class="container">
+        <h1 id="encabezado" class="encabezado">Selecciona el Producto de tu Interés</h1>
+        
+        <!-- Deportivo -->
+        <div class="category-section" data-category="Deportivo">
+            <h3 class="category-title">Deportivo</h3>
+            <div class="row">
+                <div class="four columns">
+                    <div class="card" style="height: 100%;">
+                        <img src="img/curso1.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Proteina Barbarus</h4>
+                            <p>Hipercalorica 2Lb</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$160.000 <span class="u-pull-right">$155.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="1" data-name="Proteina Barbarus" data-price="155000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso2.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Proteina Iso Wey</h4>
+                            <p>Hidrolizada 2Lb</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$250.000 <span class="u-pull-right">$245.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="2" data-name="Proteina Iso Wey" data-price="245000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso3.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Creatina Monohidratada</h4>
+                            <p>100 Servicios</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$135.000 <span class="u-pull-right">$130.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="3" data-name="Creatina Monohidratada" data-price="130000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+            <div class="row">
+                <div class="four columns">
+                    <div class="card" style="height: 100%;">
+                        <img src="img/curso4.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Proteina Barbarus</h4>
+                            <p>Hipercalorica 4Lb</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$260.000 <span class="u-pull-right">$255.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="4" data-name="Proteina Barbaru" data-price="255000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso6.jpeg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Proteina Beephy</h4>
+                            <p>2L Vainilla</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$245.000 <span class="u-pull-right">$240.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="5" data-name="Proteina Beephy" data-price="240000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso5.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Creatina Monohidratada</h4>
+                            <p>50 Servicios</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$75.000 <span class="u-pull-right">$70.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="6" data-name="Creatina Monohidratada" data-price="70000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="four columns">
+                    <div class="card" style="height: 100%;">
+                        <img src="img/curso7.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Esquare</h4>
+                            <p>Quemador 60S</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$95.000 <span class="u-pull-right">$90.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="7" data-name="Esquare" data-price="90000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso8.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>BCAA'S Aminoácido</h4>
+                            <p>90 Capsulas</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$90.000 <span class="u-pull-right">$85.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="8" data-name="BCAA'S Aminoácido" data-price="$85000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso9.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Carnitina 1000Mg</h4>
+                            <p>Quemador 60 Tabletas</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$105.000 <span class="u-pull-right">$100.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="9" data-name="Carnitina 1000Mg" data-price="100000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Suplementos -->
+        <div class="category-section" data-category="Suplementos">
+            <h3 class="category-title">Suplementos</h3>
+            <div class="row">
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso21.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Omega 3</h4>
+                            <p>100 Softgels</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$80.000 <span class="u-pull-right">$75.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="10" data-name="Omega 3" data-price="75000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso22.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Supermagnesio</h4>
+                            <p>100 Softgels</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$95.000 <span class="u-pull-right">$90.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="11" data-name="Supermagnesio" data-price="90000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso23.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>PROMOVE UCII </h4>
+                            <p>(UNDENATURED COLLAGEN TYPE II)</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio"> <span class="u-pull-right">$97.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="12" data-name="PROMOVE UCII" data-price="97000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <div class="row">
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso24.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Lyndora </h4>
+                            <p>Adelgazante</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio"> <span class="u-pull-right">$85.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="13" data-name="Lyndora" data-price="85000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso25.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>P natal </h4>
+                            <p>60 Softgels</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio"> <span class="u-pull-right">$85.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="14" data-name="P natal" data-price="85000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso26.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Resveratrol </h4>
+                            <p>100 unidiades</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio"> <span class="u-pull-right">$70.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="15" data-name="Resveratrol " data-price="70000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vitaminas -->
+        <div class="category-section" data-category="Vitaminas">
+            <h3 class="category-title">Vitaminas</h3>
+            <div class="row">
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso31.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Vitaday</h4>
+                            <p>Multivitaminico</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$70.000 <span class="u-pull-right">$65.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="16" data-name="Vitaday" data-price="65000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso32.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Vitamina E 1000IU</h4>
+                            <p>100 Softgels</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$125.000 <span class="u-pull-right">$120.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="17" data-name="Vitamina E 1000IU" data-price="120000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <div class="card">
+                        <img src="img/curso33.jpg" class="imagen-curso u-full-width">
+                        <div class="info-card">
+                            <h4>Complejo B </h4>
+                            <p>60 Softgels</p>
+                            <img src="img/estrellas.png">
+                            <p class="precio">$65.000 <span class="u-pull-right">$60.000</span></p>
+                            <a href="#" class="u-full-width button-primary button input agregar-carrito" data-id="18" data-name="Complejo B" data-price="60000">Agregar Al Carrito</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+</div>
+<div id="payment-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>Confirmar Pedido</h3>
+        <div class="payment-methods">
+            <!-- Instrucciones de Transferencia -->
+            <div class="row">
+                <div class="twelve columns">
+                    <div class="payment-instructions">
+                        <div class="transferencia-header">
+                            <i class="fas fa-university"></i>
+                            <h4>Transferencia Bancaria</h4>
+                        </div>
+                        
+                        <div class="bank-details">
+                            <p><strong>Datos para la transferencia:</strong></p>
+                            <div class="bank-info">
+                                <div class="info-item">
+                                    <i class="fas fa-building"></i>
+                                    <div>
+                                        <p class="label">Banco:</p>
+                                        <p class="value">Nequi</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-credit-card"></i>
+                                    <div>
+                                        <p class="label">Cuenta:</p>
+                                        <p class="value"> @3219360136</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-user"></i>
+                                    <div>
+                                        <p class="label">Titular:</p>
+                                        <p class="value">Jesus Chacon</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <div>
+                                        <p class="label">Monto a transferir:</p>
+                                        <p class="value amount">$<span id="transfer-amount">0</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="transfer-instructions">
+                            <p><strong>Instrucciones:</strong></p>
+                            <ol>
+                                <li>Realiza la transferencia por el monto exacto indicado</li>
+                                <li>Toma una foto o captura del comprobante</li>
+                                <li>Haz clic en "Confirmar y Enviar por WhatsApp"</li>
+                                <li>Adjunta el comprobante en el chat de WhatsApp</li>
+                                <li>Tu pedido se procesará en 1-2 horas hábiles</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="confirmation-buttons">
+                            <button class="button u-full-width" id="cancelar-pedido">
+                                <i class="fas fa-times"></i> Cancelar
+                            </button>
+                            <button class="button button-primary u-full-width" id="confirmar-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Confirmar y Enviar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="four columns">
+                    <div class="contact-info">
+                        <h5>Contacto</h5>
+                        <p><i class="fas fa-phone"></i> (321) 936-0136</p>
+                        <p><i class="fab fa-whatsapp"></i> WhatsApp: +573219360136</p>
+                        <p><i class="fas fa-envelope"></i> lotopurotiendanaturista@gmail.com</p>
+                    </div>
+                </div>
+                <div class="four columns">
+                    <nav id="principal" class="menu">
+                        <a class="enlace" href="#">Suplementos Deportivos</a>
+                        <a class="enlace" href="#">Vitaminas</a>
+                        <a class="enlace" href="#">Nutrición Saludable</a>
+                        <a class="enlace" href="#">Compra fácil y Segura</a>
+                        <a class="enlace" href="#">Atención Personalizada</a>
+                    </nav>
+                </div>
+                <div class="four columns">
+                    <nav id="secundaria" class="menu">
+                        <a class="enlace" href="https://www.instagram.com/loto.puro?igsh=NTBvdzdxeHkxYzNh">instagram</a>
+                        <a class="enlace" href="https://www.tiktok.com/@loto.puro5?_r=1&_t=ZS-93yiDNbMHJt">tiktok</a>
+                        <a class="enlace" href="https://www.facebook.com/share/1AWZfdsjnA/">facebook</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+ 
+</body>
+
+</html>
